@@ -1,0 +1,132 @@
+/* Prevent adjustments of font size after orientation changes in IE on Windows Phone and in iOS.  */
+html {-webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;}
+
+/*  apply a natural box layout model to all elements  */
+* { -moz-box-sizing: border-box; -webkit-box-sizing: border-box; box-sizing: border-box; }
+
+label {display: block;}
+
+
+/* switches */
+.hideMe {display: none;}
+.showMe {display: block;}
+
+/* New Profile Styling */
+#newProfile {   
+    margin-top: 20px;
+    background: linear-gradient(to top, #6baed6, #d9e2ec);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#newProfile p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#newProfile form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#newProfile label { 
+    display: block;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+    font-size: 14px;
+    text-align: left;
+}
+
+#newProfile input, #newProfile select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: border-color 0.3s ease;
+}
+
+#newProfile input:focus, #newProfile select:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}
+
+#newProfile input[type="submit"] {
+    background-color: #4CAF50;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    padding: 12px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+#newProfile input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+
+/* Current Profile Styling */
+#myProfile {
+    margin-top: 30px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#myProfile section {
+    background: #6baed6;
+    border: none;
+    border-radius: 8px;
+    margin: 0 10px 20px 10px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    color: white;
+}
+
+#myProfile img {
+    max-width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+}
+
+#myProfile p {
+    display: block;
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+#myProfile button {
+    display: block;
+    margin: 10px auto;
+    padding: 12px 24px;
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 14px;
+}
+
+#myProfile button:hover {
+    background-color: #ee5a52;
+}
